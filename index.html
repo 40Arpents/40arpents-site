@@ -238,7 +238,6 @@ a:hover{color:var(--accent)}
 
     <div class="info">
       <div class="hours">
-        <div class="status" id="status"><i></i><span></span></div>
         <div id="hours"></div>
       </div>
       <ul class="links" id="links"></ul>
@@ -393,8 +392,8 @@ function renderHours(){
     ? g.map(x=>`<div><span class="d">${x.label}</span><span>${x.hours}</span></div>`).join("") +
       (Object.values(H.days).filter(v=>v&&v.length).length<7 ? `<div class="note">${t.otherDays}</div>`:"")
     : `<div>${t.noHours}</div>`;
-  const st=statusText(), el=$("#status");
-  el.className="status"+(st.open?" open":""); el.querySelector("span").textContent=st.txt;
+  const el=$("#status");   // ligne « Ouvert / Fermé » retirée de la page; réactivable en remettant l'élément #status
+  if(el){ const st=statusText(); el.className="status"+(st.open?" open":""); el.querySelector("span").textContent=st.txt; }
 }
 
 function renderLinks(){
