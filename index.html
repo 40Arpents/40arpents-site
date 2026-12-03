@@ -162,7 +162,7 @@ a:hover{color:var(--accent)}
 .about{font-size:clamp(15px,1.45vw,19px);line-height:1.38;margin-bottom:16px;max-width:46ch}
 .addr{border-top:1px solid var(--ink);padding:8px 0 10px;font-size:14.5px}
 .addr a{text-decoration:none}
-.info{display:grid;grid-template-columns:1.4fr 1fr auto;gap:20px;font-size:14.5px;align-items:end}
+.info{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;font-size:14.5px;align-items:end}
 .info ul{list-style:none}
 .status{display:flex;align-items:center;gap:7px;margin-bottom:6px}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
@@ -245,7 +245,6 @@ a:hover{color:var(--accent)}
         <div id="hours"></div>
       </div>
       <ul class="links" id="links"></ul>
-      <span class="copy"><span class="credit"><span id="creditLbl">Crédit</span> <a href="https://www.instagram.com/loikwax/" target="_blank" rel="noopener">Loïk Cyr</a></span>© 40 Arpents</span>
     </div>
   </section>
 
@@ -416,7 +415,7 @@ function setLang(l){
   try{localStorage.setItem("40a-lang",l);}catch(e){}
   $("#storyText").innerHTML = T[l].story.map(p=>`<p>${p}</p>`).join("") +
     `<blockquote class="quote"><p>« ${T[l].quote} »</p><cite>— ${T[l].quoteBy}</cite></blockquote>`;
-  $("#creditLbl").textContent = T[l].credit;
+  
   $("#storyClose").setAttribute("aria-label", l==="fr"?"Fermer":"Close");
   renderHours(); renderLinks();
 }
