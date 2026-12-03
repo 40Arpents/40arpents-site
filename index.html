@@ -147,13 +147,13 @@ a:hover{color:var(--accent)}
 .logo{display:flex;justify-content:center;padding:4px 0 18px}
 .logo img{height:clamp(78px,12.5vh,130px);width:auto}
 
-.nav{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:4px}
+.nav{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:4px}
 .nav a{line-height:1.1 !important;display:flex;align-items:center;justify-content:center;text-align:center;height:clamp(44px,6.4vh,58px);font:500 15px/1 var(--cond);text-transform:uppercase;letter-spacing:.03em;text-decoration:none;padding:0 8px}
 .nav a + a{border-left:1px solid var(--ink)}
 .nav a:hover{background:var(--ink);color:var(--bg)}
 
 .book{display:flex;align-items:center;justify-content:center;height:clamp(48px,7vh,64px);margin-top:6px;border-bottom:1px solid var(--ink);
-  background:var(--forest);color:var(--on-accent);text-decoration:none;font:500 17px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em;transition:background .2s}
+  background:var(--forest);color:var(--on-accent);text-decoration:none;font:500 17px/1 var(--cond);text-transform:uppercase;letter-spacing:.16em;transition:background .2s}
 .book:hover{background:var(--ink);color:var(--bg)}
 .book-wrap{padding-bottom:6px;border-bottom:1px solid var(--ink)}
 .book-wrap .book{border-bottom:0}
@@ -165,6 +165,8 @@ a:hover{color:var(--accent)}
 .about{font-size:clamp(15px,1.45vw,19px);line-height:1.38;margin-bottom:16px;max-width:46ch}
 .addr{border-top:1px solid var(--ink);padding:8px 0 10px;font-size:14.5px}
 .addr a{text-decoration:none}
+.addr a::after{content:" ↗";opacity:.55}
+.addr a:hover{text-decoration:underline;text-underline-offset:3px}
 .info{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;font-size:14.5px;align-items:end}
 .info ul{list-style:none}
 .status{display:flex;align-items:center;gap:7px;margin-bottom:6px}
@@ -229,7 +231,6 @@ a:hover{color:var(--accent)}
     <nav class="nav">
       <a href="#histoire" id="storyBtn" data-i18n="n0">Notre projet</a>
       <a class="js-airbnb" href="#" target="_blank" rel="noopener" data-i18n="n1">Dormir à la ferme</a>
-      <a class="js-map" href="#" target="_blank" rel="noopener" data-i18n="n2">Itinéraire</a>
     </nav>
     <div class="book-wrap">
       <a class="book js-libro" href="#" target="_blank" rel="noopener" data-i18n="book">Réserver une table</a>
